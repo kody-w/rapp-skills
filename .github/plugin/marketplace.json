@@ -5,13 +5,13 @@
     "url": "https://github.com/kody-w"
   },
   "metadata": {
-    "description": "Skills you can use, share as one file, and move anywhere. Turn a Python agent into a skill anyone can use, or a skill into one Python file that runs on a server, with nothing lost either way.",
+    "description": "Skills that do the same thing on every AI. A RAPP skill encloses its agent's actual program with a fingerprint, so any AI runs the author's exact code instead of interpreting instructions. Share it as one file, check it is the real one, and turn it into one Python file for a server and back, with nothing lost either way.",
     "version": "1.0.0"
   },
   "plugins": [
     {
       "name": "rapp-skills",
-      "description": "Skills you can use, share as one file, and move anywhere. Turn a Python agent into a skill anyone can use, or a skill into one Python file that runs on a server, with nothing lost either way.",
+      "description": "Skills that do the same thing on every AI. A RAPP skill encloses its agent's actual program with a fingerprint, so any AI runs the author's exact code instead of interpreting instructions. Share it as one file, check it is the real one, and turn it into one Python file for a server and back, with nothing lost either way.",
       "version": "1.0.0",
       "source": "./",
       "category": "productivity",

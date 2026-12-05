@@ -12,7 +12,8 @@ metadata:
 What you can do with this, in plain words:
 
 - **Use a skill.** Put a skill's folder, or just its `SKILL.md`, where your AI tool reads skills and
-  ask for it. It carries its own code and a small launcher, so it just runs.
+  ask for it. It carries its exact program, fingerprinted, and a small launcher, so it
+  runs the same way on every AI.
 - **Share a skill.** One `SKILL.md` file is the whole thing. Send it.
 - **Take a skill somewhere else.** When it needs to run on a server or be shared with a team as one
   Python file, make it one. Nothing is lost, and you can turn it back into a skill any time.

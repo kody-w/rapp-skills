@@ -22,8 +22,27 @@ their AI theirs: who they are, how they like to be helped, what they are working
 have taught it. Any AI that reads skills reads it. The person's AI moves with them from Claude
 Code to Copilot to whatever comes next, unchanged, and each one "just knows them".
 
-**Skills that just work.** A skill is one file too. Put it where your AI reads skills and ask for
-it in plain words. It carries its own code, so it runs. Share it by sending the file.
+**Skills that do the same thing every time.** A skill is one file too. Put it where your AI reads
+skills and ask for it in plain words. Share it by sending the file.
+
+## Why a RAPP skill, not just a skill
+
+An ordinary skill file is a set of instructions. Each AI that reads it works out what to do on its
+own, so the same skill can do a slightly different thing in Claude Code, in Copilot, today and
+next month. Over time copies drift, and nobody can tell which one is right.
+
+A RAPP skill encloses the actual working program, the agent's own `agent.py`, sealed inside the
+file with its fingerprint. The AI does not guess what the skill means; it runs the exact program
+the author wrote. That gives a person four things a plain skill cannot:
+
+- **The same result on every AI.** One program, not one interpretation per AI.
+- **Proof it is the real one.** The fingerprint shows the program inside is byte for byte the one
+  that was shared. A changed copy is caught, not trusted.
+- **No loss going either way.** The program can be taken back out of the skill, byte for byte, and
+  run on a server or in a team's shared runtime, then turned back into the same skill.
+- **Nothing extra to install.** It is still one file that any AI which reads skills can use.
+
+A plain skill says what to do. A RAPP skill is the thing that does it.
 
 **Nowhere to go and nothing to learn.** No installs, no accounts, no terms. When more is needed,
 the AI fetches it, the way it fetches anything else it needs, and the person never hears how.
@@ -40,8 +59,8 @@ same way, so what works in one place works in every place, and nothing is lost i
 medium is RAPP. It is the connective tissue that gets everything out of whatever AI is in front
 of the person, regardless of where any platform is today. It is invisible on purpose.
 
-A skill can always become one Python file, and that file can always become a skill again,
-byte for byte. That is what lets the same capability run in a chat tool, on a server, or in a
+Because every RAPP skill encloses its program, a skill can always become one Python file, and
+that file can always become a skill again, byte for byte. That is what lets the same capability run in a chat tool, on a server, or in a
 team's shared runtime without a rewrite. The Brainstem, our own local runtime, still exists and
 still runs that file. It is one place a skill can go. It is never required.
 
