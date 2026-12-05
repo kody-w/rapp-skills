@@ -4,10 +4,16 @@
 [![RAPP/1](https://kody-w.github.io/rapp-hive-public/portfolio/badges/rapp-skills.svg)](https://github.com/kody-w/rapp-hive-public/blob/main/portfolio/repos/rapp-skills.md) · **New to RAPP?** [Start here: get your Brainstem →](https://github.com/kody-w/rapp-installer#start-here)
 <!-- rapp1:network-header:end -->
 
-Skills you can use, share as one file, and take anywhere. Why: [CHARTER.md](CHARTER.md).
+Skills that do the same thing on every AI. Why: [CHARTER.md](CHARTER.md).
+
+An ordinary skill is instructions, and each AI works out its own version of them, so copies drift.
+A RAPP skill encloses the actual program, the agent's `agent.py`, sealed with its fingerprint. The
+AI runs the author's exact code instead of guessing. A plain skill says what to do; a RAPP skill
+is the thing that does it.
 
 - **Use one.** Put a skill's folder, or just its `SKILL.md`, where your AI tool reads skills, then
-  ask for it in plain words. It carries its own code and a small launcher, so it just runs.
+  ask for it in plain words. It carries its exact program, fingerprinted, and a small launcher, so it
+  runs the same way on every AI.
 - **Share one.** The `SKILL.md` file is the whole thing. Send it. Nothing to install.
 - **Take one somewhere else.** When a skill needs to run on a server or be shared with a team as
   one Python file, make it one. Nothing is lost, and it turns back into a skill any time.
